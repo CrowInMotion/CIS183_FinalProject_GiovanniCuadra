@@ -21,12 +21,12 @@
         android:id="@+id/et_v_editProfile_firstName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="3dp"
         android:layout_marginTop="34dp"
         android:ems="10"
         android:hint="First Name"
         android:inputType="text"
-        app:layout_constraintStart_toStartOf="@+id/et_v_editProfile_lastName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView2" />
 
     <EditText
@@ -45,35 +45,35 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="1dp"
-        android:layout_marginBottom="34dp"
+        android:layout_marginTop="38dp"
         android:ems="10"
         android:hint="Password"
         android:inputType="textPassword"
-        app:layout_constraintBottom_toTopOf="@+id/et_v_editProfile_confirmPassword"
-        app:layout_constraintStart_toStartOf="@+id/et_v_editProfile_confirmPassword" />
+        app:layout_constraintStart_toStartOf="@+id/et_v_editProfile_email"
+        app:layout_constraintTop_toBottomOf="@+id/et_v_editProfile_email" />
 
     <EditText
         android:id="@+id/et_v_editProfile_confirmPassword"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="13dp"
+        android:layout_marginTop="34dp"
+        android:layout_marginEnd="1dp"
         android:ems="10"
         android:hint="Confirm Password"
         android:inputType="textPassword"
-        app:layout_constraintBottom_toTopOf="@+id/tv_v_editProfile_error"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintEnd_toEndOf="@+id/et_v_editProfile_password"
+        app:layout_constraintTop_toBottomOf="@+id/et_v_editProfile_password" />
 
     <EditText
         android:id="@+id/et_v_editProfile_lastName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="34dp"
+        android:layout_marginEnd="3dp"
         android:ems="10"
         android:hint="Last Name"
         android:inputType="text"
-        app:layout_constraintEnd_toEndOf="@+id/et_v_editProfile_confirmPassword"
-        app:layout_constraintStart_toStartOf="@+id/et_v_editProfile_confirmPassword"
+        app:layout_constraintEnd_toEndOf="@+id/et_v_editProfile_firstName"
         app:layout_constraintTop_toBottomOf="@+id/et_v_editProfile_firstName" />
 
     <Button
@@ -111,9 +111,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="40dp"
-        android:layout_marginBottom="12dp"
+        android:layout_marginTop="12dp"
         android:text="TextView"
-        app:layout_constraintBottom_toTopOf="@+id/btn_v_editProfile_save"
-        app:layout_constraintStart_toStartOf="@+id/btn_v_editProfile_save" />
+        app:layout_constraintStart_toStartOf="@+id/btn_v_editProfile_save"
+        app:layout_constraintTop_toBottomOf="@+id/et_v_editProfile_confirmPassword" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

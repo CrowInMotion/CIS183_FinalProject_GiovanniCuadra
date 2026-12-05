@@ -150,7 +150,6 @@ public class DatabaseHelper extends SQLiteOpenHelper
         try
         {
             statement.bindString(1, p.getEmail().trim().toLowerCase(Locale.ROOT));
-
             statement.bindString(2, p.getFirstName());
             statement.bindString(3, p.getLastName());
             statement.bindString(4, p.getPassword());
@@ -184,11 +183,7 @@ public class DatabaseHelper extends SQLiteOpenHelper
 
         String query = "INSERT INTO " + gamesTableName + " (playerEmail, score) VALUES (?, ?)";
 
-        db.execSQL(query, new Object[]
-                {
-                        g.getPlayer().getEmail(),
-                        g.getScore()
-                });
+        db.execSQL(query, new Object[]{g.getPlayer().getEmail(), g.getScore()});
     }
 
     public ArrayList<Game> getAllGames()

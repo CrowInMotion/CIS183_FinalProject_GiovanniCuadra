@@ -7,154 +7,179 @@
     android:layout_height="match_parent"
     tools:context=".GameActivity">
 
-    <Button
-        android:id="@+id/btn_v_game_tile1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginEnd="18dp"
-        android:text="Button"
-        app:layout_constraintBaseline_toBaselineOf="@+id/btn_v_game_tile2"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile2"
-        app:layout_constraintHorizontal_chainStyle="packed"
-        app:layout_constraintStart_toStartOf="parent" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile6"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="14dp"
-        android:layout_marginEnd="18dp"
-        android:text="Button"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile5"
-        app:layout_constraintHorizontal_chainStyle="packed"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile1" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile8"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="11dp"
-        android:layout_marginEnd="16dp"
-        android:text="Button"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile9"
-        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile7"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile5" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile5"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="14dp"
-        android:layout_marginEnd="16dp"
-        android:text="Button"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile4"
-        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile6"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile2" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile9"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginEnd="9dp"
-        android:text="Button"
-        app:layout_constraintBaseline_toBaselineOf="@+id/btn_v_game_tile8"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile8" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile3"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="41dp"
-        android:layout_marginEnd="9dp"
-        android:text="Button"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile2"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile7"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="11dp"
-        android:layout_marginEnd="18dp"
-        android:text="Button"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile8"
-        app:layout_constraintHorizontal_chainStyle="packed"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile6" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile4"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginEnd="9dp"
-        android:text="Button"
-        app:layout_constraintBaseline_toBaselineOf="@+id/btn_v_game_tile5"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile5" />
-
-    <Button
-        android:id="@+id/btn_v_game_tile2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginEnd="16dp"
-        android:text="Button"
-        app:layout_constraintBaseline_toBaselineOf="@+id/btn_v_game_tile3"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile3"
-        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile1" />
-
-    <ImageView
-        android:id="@+id/iv_v_game_dice1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="1dp"
-        android:layout_marginEnd="6dp"
-        app:layout_constraintEnd_toStartOf="@+id/iv_v_game_dice2"
-        app:layout_constraintHorizontal_chainStyle="packed"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/iv_v_game_dice2"
-        tools:srcCompat="@tools:sample/avatars" />
-
-    <ImageView
-        android:id="@+id/iv_v_game_dice2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="22dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/iv_v_game_dice1"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile9"
-        tools:srcCompat="@tools:sample/avatars" />
-
     <TextView
         android:id="@+id/tv_v_game_rollTotal"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="23dp"
-        android:layout_marginBottom="13dp"
-        android:text="TextView"
-        app:layout_constraintBottom_toTopOf="@+id/btn_v_game_rollDice"
-        app:layout_constraintStart_toStartOf="@+id/btn_v_game_rollDice" />
-
-    <Button
-        android:id="@+id/btn_v_game_rollDice"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="56dp"
-        android:text="Roll Dice"
+        android:layout_marginTop="19dp"
+        android:text="Roll Total"
+        android:textAlignment="center"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/iv_v_game_dice2" />
+        app:layout_constraintTop_toBottomOf="@+id/iv_v_game_dice1" />
 
     <Button
         android:id="@+id/btn_v_game_quit"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="8dp"
-        android:layout_marginTop="23dp"
+        android:layout_marginTop="16dp"
         android:text="Quit"
-        app:layout_constraintStart_toStartOf="@+id/btn_v_game_rollDice"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/btn_v_game_rollDice" />
+
+    <TextView
+        android:id="@+id/tv_v_game_remainingTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:text="Select Tiles"
+        android:textAlignment="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_game_rollTotal" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="16dp"
+        android:text="Button"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile5"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile3" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="Button"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile6"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile2" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="Button"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile7"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile5" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="21dp"
+        android:text="Button"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile1"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_game_ptsLeft" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="Button"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile8"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile4" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="16dp"
+        android:text="Button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile1" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="21dp"
+        android:text="Button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_game_ptsLeft" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="52dp"
+        android:layout_marginTop="16dp"
+        android:text="Button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile6" />
+
+    <ImageView
+        android:id="@+id/iv_v_game_dice1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="17dp"
+        app:layout_constraintEnd_toStartOf="@+id/iv_v_game_dice2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile8"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <Button
+        android:id="@+id/btn_v_game_tile3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="21dp"
+        android:text="Button"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile2"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_game_bestScore" />
+
+    <ImageView
+        android:id="@+id/iv_v_game_dice2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="17dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/iv_v_game_dice1"
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile8"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <Button
+        android:id="@+id/btn_v_game_rollDice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="Roll Dice"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_game_remainingTotal" />
+
+    <TextView
+        android:id="@+id/tv_v_game_ptsLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="119dp"
+        android:layout_marginTop="28dp"
+        android:text="Left 0 pts"
+        android:textAlignment="center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_game_bestScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="54dp"
+        android:layout_marginTop="28dp"
+        android:text="Your Best "
+        android:textAlignment="center"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_game_ptsLeft"
+        app:layout_constraintTop_toTopOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

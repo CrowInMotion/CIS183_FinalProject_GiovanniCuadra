@@ -11,63 +11,66 @@
         android:id="@+id/et_v_scores_playerName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="37dp"
+        android:layout_marginTop="16dp"
         android:ems="10"
         android:hint="Player Name"
         android:inputType="text"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/textView7" />
 
     <EditText
         android:id="@+id/et_v_scores_maxScore"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="3dp"
-        android:layout_marginBottom="13dp"
+        android:layout_marginTop="16dp"
         android:ems="10"
         android:hint="Maximum Score"
         android:inputType="number"
-        app:layout_constraintBottom_toTopOf="@+id/tv_v_scores_error"
-        app:layout_constraintStart_toStartOf="@+id/et_v_scores_minScore" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_v_scores_minScore" />
 
     <EditText
         android:id="@+id/et_v_scores_minScore"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="22dp"
-        android:layout_marginEnd="1dp"
+        android:layout_marginTop="16dp"
         android:ems="10"
         android:hint="Minimum Score"
         android:inputType="number"
-        app:layout_constraintEnd_toEndOf="@+id/et_v_scores_playerName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/et_v_scores_playerName" />
 
     <Button
-        android:id="@+id/btn_v_scores_filterScores"
-        android:layout_width="wrap_content"
+        android:id="@+id/btn_v_scores_back"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="259dp"
-        android:layout_marginEnd="48dp"
-        android:text="Filter Scores"
-        app:layout_constraintEnd_toEndOf="@+id/lv_v_scores_scoreList"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="8dp"
+        android:text="Back"
+        app:layout_constraintEnd_toStartOf="@+id/btn_v_scores_filterScores"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_scores_error" />
 
     <Button
-        android:id="@+id/btn_v_scores_back"
-        android:layout_width="wrap_content"
+        android:id="@+id/btn_v_scores_filterScores"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="2dp"
-        android:layout_marginBottom="8dp"
-        android:text="Back"
-        app:layout_constraintBottom_toTopOf="@+id/lv_v_scores_scoreList"
-        app:layout_constraintEnd_toStartOf="@+id/tv_v_scores_error" />
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="32dp"
+        android:text="Filter Scores"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btn_v_scores_back"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_scores_error" />
 
     <ListView
         android:id="@+id/lv_v_scores_scoreList"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        android:layout_marginTop="8dp"
+        android:layout_marginTop="16dp"
         android:layout_marginBottom="1dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -78,8 +81,20 @@
         android:id="@+id/tv_v_scores_error"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="10dp"
+        android:layout_marginTop="8dp"
         android:text="TextView"
-        app:layout_constraintBottom_toTopOf="@+id/btn_v_scores_filterScores"
-        app:layout_constraintEnd_toStartOf="@+id/btn_v_scores_filterScores" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_v_scores_maxScore" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="View Player Scores"
+        android:textAlignment="center"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>
