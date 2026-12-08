@@ -62,13 +62,21 @@ public class ScoreListAdapter extends BaseAdapter
         Game g = listOfGames.get(position);
 
         //Display the game's rank
-        tv_j_rank.setText(String.valueOf(position + 1));
+        if ((position + 1) < 10)
+        {
+            tv_j_rank.setText("Rank 0" + (position + 1) + ": ");
+        }
+
+        else
+        {
+            tv_j_rank.setText("Rank " + (position + 1) + ": ");
+        }
 
         //Display the player's full name
         tv_j_name.setText(g.getPlayer().getFullName());
 
         //Display the game's score
-        tv_j_score.setText(String.valueOf(g.getScore()));
+        tv_j_score.setText("Score: " + g.getScore());
 
         return convertView;
     }

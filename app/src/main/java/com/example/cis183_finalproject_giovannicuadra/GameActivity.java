@@ -203,21 +203,23 @@ public class GameActivity extends AppCompatActivity
     private void updatePointsLeft()
     {
         int pointsLeft = gameManager.calculateScore();
-        tv_j_ptsLeft.setText("Left " + pointsLeft + " pts");
+
+        tv_j_ptsLeft.setText(String.valueOf(pointsLeft));
     }
 
     private void updateBestScore()
     {
         Player p = SessionData.getLoggedInPlayer();
+
         int bestScore = dbHelper.getBestScore(p.getEmail());
 
         if (bestScore == -1)
         {
-            tv_j_bestScore.setText("Your Best: N/A");
+            tv_j_bestScore.setText("N/A");
         }
         else
         {
-            tv_j_bestScore.setText("Your Best: " + bestScore);
+            tv_j_bestScore.setText(String.valueOf(bestScore));
         }
     }
 
@@ -388,8 +390,7 @@ public class GameActivity extends AppCompatActivity
         //Check if the player has rolled yet
         else if (!gameManager.isDiceRolled())
         {
-            tv_j_remainingTotal.setText(
-                    "Roll the dice to begin");
+            tv_j_remainingTotal.setText("Roll the dice to begin");
         }
 
         //Check if the selected numbers will shut the entire box
@@ -458,9 +459,7 @@ public class GameActivity extends AppCompatActivity
         }
         catch (SQLiteException e)
         {
-            Toast.makeText(GameActivity.this,
-                    "Error: Unable to save game",
-                    Toast.LENGTH_LONG).show();
+            Toast.makeText(GameActivity.this, "Error: Unable to save game", Toast.LENGTH_LONG).show();
 
             return false;
         }
