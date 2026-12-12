@@ -41,9 +41,6 @@ public class GameActivity extends AppCompatActivity
     Button btn_j_rollDice;
     Button btn_j_quit;
 
-    ImageView iv_j_dice1;
-    ImageView iv_j_dice2;
-
     TextView tv_j_rollTotal;
     TextView tv_j_remainingTotal;
     TextView tv_j_ptsLeft;
@@ -97,9 +94,6 @@ public class GameActivity extends AppCompatActivity
         //Initialize remaining GUI elements
         btn_j_rollDice = findViewById(R.id.btn_v_game_rollDice);
         btn_j_quit = findViewById(R.id.btn_v_game_quit);
-
-        iv_j_dice1 = findViewById(R.id.iv_v_game_dice1);
-        iv_j_dice2 = findViewById(R.id.iv_v_game_dice2);
 
         tv_j_rollTotal = findViewById(R.id.tv_v_game_rollTotal);
         tv_j_remainingTotal = findViewById(R.id.tv_v_game_remainingTotal);
@@ -256,7 +250,6 @@ public class GameActivity extends AppCompatActivity
     private void updateGameDisplay()
     {
         updateTileButtons();
-        updateDiceImages();
         updateRollButton();
         updateRollTotal();
         updateRemainingTotal();
@@ -318,24 +311,6 @@ public class GameActivity extends AppCompatActivity
                 currentButton.setBackgroundTintList(ColorStateList.valueOf(unavailableColor));
                 currentButton.setTextColor(Color.WHITE);
             }
-        }
-    }
-
-    private void updateDiceImages()
-    {
-        //Dice drawable resources will be added later
-        int dice1 = gameManager.getDice1();
-        int dice2 = gameManager.getDice2();
-
-        if (dice1 == 0 || dice2 == 0)
-        {
-            iv_j_dice1.setVisibility(View.INVISIBLE);
-            iv_j_dice2.setVisibility(View.INVISIBLE);
-        }
-        else
-        {
-            iv_j_dice1.setVisibility(View.VISIBLE);
-            iv_j_dice2.setVisibility(View.VISIBLE);
         }
     }
 

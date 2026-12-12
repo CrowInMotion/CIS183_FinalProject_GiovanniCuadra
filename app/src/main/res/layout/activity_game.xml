@@ -5,14 +5,58 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#F5F1E8"
     tools:context=".GameActivity">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView3"
+        android:layout_width="91dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="6dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/cardView"
+        app:layout_constraintEnd_toEndOf="@+id/textView_bestScore"
+        app:layout_constraintStart_toStartOf="@+id/textView_bestScore"
+        app:layout_constraintTop_toTopOf="@+id/textView_bestScore" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView2"
+        android:layout_width="91dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="6dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/cardView"
+        app:layout_constraintEnd_toEndOf="@+id/textView_ptsLeft"
+        app:layout_constraintStart_toStartOf="@+id/textView_ptsLeft"
+        app:layout_constraintTop_toTopOf="@+id/textView_ptsLeft" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView"
+        android:layout_width="375dp"
+        android:layout_height="201dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="18dp"
+        app:cardBackgroundColor="#795132"
+        app:cardCornerRadius="6dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_game_rollTotal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_game_ptsLeft"
+        app:layout_constraintVertical_bias="1.0" />
 
     <TextView
         android:id="@+id/textView_ptsLeft"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="32dp"
-        android:layout_marginTop="50dp"
+        android:layout_marginTop="75dp"
         android:text="Points Left"
         android:textAlignment="center"
         app:layout_constraintEnd_toStartOf="@+id/textView_bestScore"
@@ -36,7 +80,7 @@
         android:id="@+id/textView_bestScore"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="50dp"
+        android:layout_marginTop="75dp"
         android:layout_marginEnd="32dp"
         android:text="Your Best"
         android:textAlignment="center"
@@ -61,8 +105,10 @@
         android:id="@+id/btn_v_game_tile1"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="21dp"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile2"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tv_v_game_ptsLeft" />
@@ -71,8 +117,10 @@
         android:id="@+id/btn_v_game_tile2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="21dp"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toStartOf="@+id/btn_v_game_tile3"
         app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile1"
         app:layout_constraintTop_toBottomOf="@+id/tv_v_game_ptsLeft" />
@@ -81,8 +129,10 @@
         android:id="@+id/btn_v_game_tile3"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="21dp"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/btn_v_game_tile2"
         app:layout_constraintTop_toBottomOf="@+id/tv_v_game_bestScore" />
@@ -92,7 +142,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="@+id/btn_v_game_tile3"
         app:layout_constraintStart_toStartOf="@+id/btn_v_game_tile3"
         app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile3" />
@@ -102,7 +154,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="@+id/btn_v_game_tile2"
         app:layout_constraintStart_toStartOf="@+id/btn_v_game_tile2"
         app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile2" />
@@ -112,7 +166,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="@+id/btn_v_game_tile1"
         app:layout_constraintStart_toStartOf="@+id/btn_v_game_tile1"
         app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile1" />
@@ -122,7 +178,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="@+id/btn_v_game_tile6"
         app:layout_constraintStart_toStartOf="@+id/btn_v_game_tile6"
         app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile6" />
@@ -132,7 +190,9 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="@+id/btn_v_game_tile5"
         app:layout_constraintStart_toStartOf="@+id/btn_v_game_tile5"
         app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile5" />
@@ -142,41 +202,24 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
+        android:backgroundTint="#EAD5AD"
         android:text="Button"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="@+id/btn_v_game_tile4"
         app:layout_constraintStart_toStartOf="@+id/btn_v_game_tile4"
         app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile4" />
-
-    <ImageView
-        android:id="@+id/iv_v_game_dice1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        app:layout_constraintEnd_toStartOf="@+id/iv_v_game_dice2"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile8"
-        tools:srcCompat="@tools:sample/avatars" />
-
-    <ImageView
-        android:id="@+id/iv_v_game_dice2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/iv_v_game_dice1"
-        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile8"
-        tools:srcCompat="@tools:sample/avatars" />
 
     <TextView
         android:id="@+id/tv_v_game_rollTotal"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="32dp"
         android:text="Roll Total"
         android:textAlignment="center"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/iv_v_game_dice1" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_v_game_tile8" />
 
     <TextView
         android:id="@+id/tv_v_game_remainingTotal"
@@ -185,6 +228,7 @@
         android:layout_marginTop="16dp"
         android:text="Select Tiles"
         android:textAlignment="center"
+        android:textColor="#302820"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tv_v_game_rollTotal" />
@@ -196,6 +240,7 @@
         android:layout_marginStart="84dp"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="84dp"
+        android:backgroundTint="#256D43"
         android:text="Roll Dice"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
@@ -209,6 +254,7 @@
         android:layout_marginStart="24dp"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="24dp"
+        android:backgroundTint="#256D43"
         android:text="Quit"
         app:layout_constraintEnd_toEndOf="@+id/btn_v_game_rollDice"
         app:layout_constraintStart_toStartOf="@+id/btn_v_game_rollDice"

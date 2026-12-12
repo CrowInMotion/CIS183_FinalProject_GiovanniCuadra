@@ -5,7 +5,22 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#F5F1E8"
     tools:context=".Login">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="50dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="6dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_login_error"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
 
     <TextView
         android:id="@+id/textView4"
@@ -13,6 +28,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="64dp"
         android:text="SHUT THE BOX"
+        android:textColor="#302820"
         android:textSize="24sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
@@ -25,6 +41,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="64dp"
         android:text="Sign In"
+        android:textColor="#302820"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -65,6 +82,7 @@
         android:layout_marginStart="84dp"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="84dp"
+        android:backgroundTint="#256D43"
         android:text="Login"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -74,7 +92,7 @@
         android:id="@+id/tv_v_login_error"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="32dp"
         android:text="Error"
         android:textAlignment="center"
         android:textColor="#FF0000"
